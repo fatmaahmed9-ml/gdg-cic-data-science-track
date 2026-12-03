@@ -1,6 +1,6 @@
 # GDG on Campus CIC · Data Science & AI Track
 
-Hi, I'm **<your Fatma>**, a <2026-2027 / Pure Mathematics & Computer Science> student at the Faculty of Science - Ain Shams University.
+Hi, I'm <your Fatma>, a <2026-2027 / Pure Mathematics & Computer Science> student at the Faculty of Science - Ain Shams University.
 This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27):
 from Python basics to data analysis, machine learning, deep learning and LLM apps.
 
